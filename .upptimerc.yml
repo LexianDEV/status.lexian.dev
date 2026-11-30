@@ -6,7 +6,7 @@ sites:
   - name: LexianDEV
     url: https://www.lexian.dev
   - name: LexianAPP
-    url: https://app.lexian.dev
+    url: https://git.lexian.dev
   - name: GoExport
     url: https://goexport.lexian.dev
   - name: FlowKit
